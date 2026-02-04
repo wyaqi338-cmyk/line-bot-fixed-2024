@@ -1,0 +1,13 @@
+{
+  "functions": {
+    "*.py": {
+      "maxDuration": 10
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/simple_bot.py"
+    }
+  ]
+}
